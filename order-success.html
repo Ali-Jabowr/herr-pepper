@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заказ оформлен — Herr Pepper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .success-section {
+      min-height: calc(100vh - 72px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 1rem;
+    }
+    .success-card {
+      text-align: center;
+      max-width: 520px;
+      width: 100%;
+    }
+    .success-icon {
+      font-size: 5rem;
+      line-height: 1;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+    .success-card__title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    .success-card__sub {
+      font-size: 1.05rem;
+      opacity: 0.75;
+      line-height: 1.6;
+      margin-bottom: 0.5rem;
+    }
+    .success-card__note {
+      font-size: 0.85rem;
+      opacity: 0.45;
+      margin-bottom: 2.5rem;
+    }
+    .success-card__actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper — на главную">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html"   class="nav__link">Главная</a>
+        <a href="shop.html"    class="nav__link">Магазин</a>
+        <a href="about.html"   class="nav__link">О нас</a>
+        <a href="contact.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="success-section">
+      <div class="success-card">
+        <span class="success-icon">🌶️</span>
+        <h1 class="success-card__title">ЗАКАЗ ПРИНЯТ!</h1>
+        <p class="success-card__sub">Спасибо за заказ. Мы свяжемся с вами в ближайшее время для подтверждения и уточнения деталей доставки.</p>
+        <p class="success-card__note">Обычно перезваниваем в течение 1–2 часов в рабочее время.</p>
+        <div class="success-card__actions">
+          <a href="shop.html" class="btn btn--primary">ЕЩЁ СОУСЫ</a>
+          <a href="index.html" class="btn btn--outline">НА ГЛАВНУЮ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="shop.html">Магазин</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2025 Herr Pepper. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Корзина" aria-modal="true">
+    <div class="cart-drawer__head">
+      <p class="cart-drawer__title">КОРЗИНА</p>
+      <button class="cart-close" id="cartClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody"></div>
+    <div class="cart-drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>

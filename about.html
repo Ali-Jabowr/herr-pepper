@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Herr Pepper</title>
+  <meta name="description" content="История бренда Herr Pepper. Острые соусы ручного производства с характером.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper — на главную">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html"   class="nav__link">Главная</a>
+        <a href="shop.html"    class="nav__link">Магазин</a>
+        <a href="about.html"   class="nav__link active">О нас</a>
+        <a href="contact.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <p class="page-hero__eyebrow">Как это всё началось</p>
+          <h1 class="page-hero__title">О НАС</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-story">
+      <div class="container">
+
+        <!-- Block 1: Origin -->
+        <div class="about-block">
+          <div class="about-block__text">
+            <h2>С ЧЕГО<br>ВСЁ НАЧАЛОСЬ</h2>
+            <p>Всё началось с одержимости. С вопроса «а что если сделать острый соус, который действительно интересно есть?» Не просто жгучий — а с историей, с характером, с уважением к тому, кто его пробует.</p>
+            <p>Каждый соус Herr Pepper — это эксперимент, который прошёл десятки итераций. Пока вкус не стал именно таким, каким должен быть.</p>
+          </div>
+          <div class="about-block__visual">
+            <!-- Replace with a brand/process photo -->
+            <img src="assets/images/about-origin.jpg" alt="История Herr Pepper" onerror="this.style.display='none'">
+            <div class="visual-placeholder">🌶️</div>
+          </div>
+        </div>
+
+        <!-- Block 2: Ingredients -->
+        <div class="about-block about-block--flip">
+          <div class="about-block__text">
+            <h2>ТОЛЬКО<br>НАТУРАЛЬНОЕ</h2>
+            <p>Мы не используем консерванты, усилители вкуса или искусственные красители. Только свежие перцы, натуральные специи и проверенные рецептуры.</p>
+            <p>Читаешь состав на нашей этикетке — понимаешь каждое слово. Это не случайность, это принцип.</p>
+          </div>
+          <div class="about-block__visual">
+            <!-- Replace with ingredients/peppers photo -->
+            <img src="assets/images/about-ingredients.jpg" alt="Ингредиенты Herr Pepper" onerror="this.style.display='none'">
+            <div class="visual-placeholder">🫙</div>
+          </div>
+        </div>
+
+        <!-- Block 3: Craft -->
+        <div class="about-block">
+          <div class="about-block__text">
+            <h2>РУЧНОЕ<br>ПРОИЗВОДСТВО</h2>
+            <p>Каждая партия делается вручную. Никаких конвейеров, никакой спешки. Мы контролируем каждый этап — от выбора перцев до наклейки этикетки.</p>
+            <p>Это значит, что каждая бутылка Herr Pepper — немного другая. Живая. Настоящая.</p>
+            <a href="shop.html" class="btn btn--primary">ПОПРОБОВАТЬ</a>
+          </div>
+          <div class="about-block__visual">
+            <!-- Replace with production/making photo -->
+            <img src="assets/images/about-craft.jpg" alt="Производство Herr Pepper" onerror="this.style.display='none'">
+            <div class="visual-placeholder">🔥</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="shop.html">Магазин</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2025 Herr Pepper. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Корзина" aria-modal="true">
+    <div class="cart-drawer__head">
+      <p class="cart-drawer__title">КОРЗИНА</p>
+      <button class="cart-close" id="cartClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody"></div>
+    <div class="cart-drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>

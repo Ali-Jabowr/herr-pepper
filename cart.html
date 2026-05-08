@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформление заказа — Herr Pepper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper — на главную">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html"   class="nav__link">Главная</a>
+        <a href="shop.html"    class="nav__link">Магазин</a>
+        <a href="about.html"   class="nav__link">О нас</a>
+        <a href="contact.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <p class="page-hero__eyebrow">Почти готово</p>
+          <h1 class="page-hero__title">ОФОРМЛЕНИЕ ЗАКАЗА</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="checkout-section">
+      <div class="container">
+        <div class="checkout-wrap">
+
+          <!-- ORDER SUMMARY -->
+          <div class="order-summary">
+            <p class="order-summary__title">ВАШ ЗАКАЗ</p>
+            <div id="orderSummary">
+              <!-- Rendered by JS -->
+            </div>
+            <div class="order-divider">
+              <span>Итого</span>
+              <p class="order-grand-total" id="orderTotal">0 ₽</p>
+            </div>
+          </div>
+
+          <!-- CHECKOUT FORM -->
+          <form class="form" id="checkoutForm" novalidate>
+
+            <!-- Contact -->
+            <div class="checkout-form__section">
+              <span class="checkout-form__label">1. КОНТАКТНЫЕ ДАННЫЕ</span>
+              <div class="form__group">
+                <label class="form__label" for="co-name">Имя и фамилия</label>
+                <input class="form__input" type="text" id="co-name" name="name" placeholder="Иван Иванов" required autocomplete="name">
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="co-phone">Телефон</label>
+                <input class="form__input" type="tel" id="co-phone" name="phone" placeholder="+7 900 000 00 00" required autocomplete="tel">
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="co-email">Email</label>
+                <input class="form__input" type="email" id="co-email" name="email" placeholder="ivan@mail.ru" autocomplete="email">
+              </div>
+            </div>
+
+            <!-- Delivery -->
+            <div class="checkout-form__section">
+              <span class="checkout-form__label">2. ДОСТАВКА</span>
+              <div class="option-group">
+                <label class="option-label">
+                  <input type="radio" name="delivery" value="cdek" checked>
+                  <span>СДЭК — доставка по России</span>
+                </label>
+                <label class="option-label">
+                  <input type="radio" name="delivery" value="post">
+                  <span>Почта России</span>
+                </label>
+                <label class="option-label">
+                  <input type="radio" name="delivery" value="pickup">
+                  <span>Самовывоз (Москва)</span>
+                </label>
+              </div>
+              <div class="form__group" style="margin-top:1rem;">
+                <label class="form__label" for="co-address">Адрес доставки</label>
+                <input class="form__input" type="text" id="co-address" name="address" placeholder="Город, улица, дом, квартира" autocomplete="street-address">
+              </div>
+            </div>
+
+            <!-- Payment -->
+            <div class="checkout-form__section">
+              <span class="checkout-form__label">3. ОПЛАТА</span>
+              <div class="option-group">
+                <label class="option-label">
+                  <input type="radio" name="payment" value="cod" checked>
+                  <span>Наличными при получении</span>
+                </label>
+                <label class="option-label">
+                  <input type="radio" name="payment" value="card" disabled>
+                  <span style="opacity:.4">Банковская карта онлайн</span>
+                  <span class="badge-soon">СКОРО</span>
+                </label>
+                <label class="option-label">
+                  <input type="radio" name="payment" value="sbp" disabled>
+                  <span style="opacity:.4">СБП (Система быстрых платежей)</span>
+                  <span class="badge-soon">СКОРО</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="co-comment">Комментарий к заказу</label>
+              <textarea class="form__textarea" id="co-comment" name="comment" placeholder="Пожелания по доставке, подарочная упаковка..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" style="margin-top:0.5rem; font-size:1.1rem;">
+              ПОДТВЕРДИТЬ ЗАКАЗ
+            </button>
+            <p id="formStatus" style="font-size:0.85rem;opacity:0.6;margin-top:0.75rem;display:none;"></p>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="shop.html">Магазин</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2025 Herr Pepper. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Корзина" aria-modal="true">
+    <div class="cart-drawer__head">
+      <p class="cart-drawer__title">КОРЗИНА</p>
+      <button class="cart-close" id="cartClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody"></div>
+    <div class="cart-drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>

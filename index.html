@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herr Pepper — Острые соусы ручного производства</title>
+  <meta name="description" content="Острые соусы ручного производства. Натуральные ингредиенты, уникальные вкусы. Titty Haity, Mango Jungo и другие.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper — на главную">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html"   class="nav__link active">Главная</a>
+        <a href="shop.html"    class="nav__link">Магазин</a>
+        <a href="about.html"   class="nav__link">О нас</a>
+        <a href="contact.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="hero" aria-label="Главный баннер">
+      <div class="container">
+
+        <div class="hero__content">
+          <p class="hero__eyebrow">Острые соусы ручного производства</p>
+          <h1 class="hero__title">ОГОНЬ<br>В КАЖДОЙ<br>КАПЛЕ</h1>
+          <p class="hero__sub">Три соуса. Три характера. Один Herr Pepper.</p>
+          <a href="shop.html" class="btn btn--primary">ПОПРОБОВАТЬ</a>
+        </div>
+
+        <!-- Product strips — place real bottle photos in assets/images/ -->
+        <div class="hero__strips" aria-hidden="true">
+
+          <div class="hero__strip hero__strip--1">
+            <img src="assets/images/titty-haity-hero.jpg" alt="Titty Haity">
+            <div class="strip__overlay">
+              <p class="strip__name">TITTY HAITY</p>
+              <div class="strip__heat">
+                <span class="dot on titty"></span>
+                <span class="dot on titty"></span>
+                <span class="dot on titty"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__strip hero__strip--2">
+            <img src="assets/images/mango-jungo.jpg" alt="Mango Jungo">
+            <div class="strip__overlay">
+              <p class="strip__name">MANGO JUNGO</p>
+              <div class="strip__heat">
+                <span class="dot on mango"></span>
+                <span class="dot on mango"></span>
+                <span class="dot on mango"></span>
+                <span class="dot on mango"></span>
+                <span class="dot"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__strip hero__strip--3">
+            <img src="assets/images/extra-hot.jpg" alt="Extra Hot">
+            <div class="strip__overlay">
+              <p class="strip__name">EXTRA HOT</p>
+              <div class="strip__heat">
+                <span class="dot on fire"></span>
+                <span class="dot on fire"></span>
+                <span class="dot on fire"></span>
+                <span class="dot on fire"></span>
+                <span class="dot on fire"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PRODUCTS ======================== -->
+    <section class="products" id="products">
+      <div class="container">
+        <h2 class="section-title">НАШИ <span>СОУСЫ</span></h2>
+        <div class="products__grid">
+
+          <!-- TITTY HAITY -->
+          <article class="product-card product-card--titty">
+            <div class="product-card__img-wrap">
+              <!-- Drop your photo here: assets/images/titty-haity.jpg -->
+              <img src="assets/images/titty-haity.jpg"
+                   alt="Острый соус Titty Haity"
+                   onerror="this.style.display='none'">
+              <span class="product-card__badge">МЯГКИЙ</span>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name">TITTY HAITY</h3>
+              <p class="product-card__desc">Тропический острый соус с нотками манго и лайма. Идеален для морепродуктов, курицы и барбекю.</p>
+              <div class="heat-meter">
+                <span class="heat-meter__label">Острота</span>
+                <div class="heat-meter__dots">
+                  <span class="dot on titty"></span>
+                  <span class="dot on titty"></span>
+                  <span class="dot on titty"></span>
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <div class="qty-ctrl card-qty"><button class="qty-btn" data-dir="-1">−</button><span class="qty-val">1</span><button class="qty-btn" data-dir="1">+</button></div>
+                <button class="btn btn--primary add-to-cart" data-id="titty-haity">В КОРЗИНУ</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- MANGO JUNGO -->
+          <article class="product-card product-card--mango">
+            <div class="product-card__img-wrap">
+              <!-- Drop your photo here: assets/images/mango-jungo.jpg -->
+              <img src="assets/images/mango-jungo.jpg"
+                   alt="Острый соус Mango Jungo"
+                   onerror="this.style.display='none'">
+              <span class="product-card__badge">ОСТРЫЙ</span>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name">MANGO JUNGO</h3>
+              <p class="product-card__desc">Дикий манговый соус с характером. Сладость и жар в одном флаконе — для тех, кто умеет ценить вкус.</p>
+              <div class="heat-meter">
+                <span class="heat-meter__label">Острота</span>
+                <div class="heat-meter__dots">
+                  <span class="dot on mango"></span>
+                  <span class="dot on mango"></span>
+                  <span class="dot on mango"></span>
+                  <span class="dot on mango"></span>
+                  <span class="dot"></span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <div class="qty-ctrl card-qty"><button class="qty-btn" data-dir="-1">−</button><span class="qty-val">1</span><button class="qty-btn" data-dir="1">+</button></div>
+                <button class="btn btn--primary add-to-cart" data-id="mango-jungo">В КОРЗИНУ</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- EXTRA HOT -->
+          <article class="product-card product-card--hot">
+            <div class="product-card__img-wrap">
+              <!-- Drop your photo here: assets/images/extra-hot.jpg -->
+              <img src="assets/images/extra-hot.jpg"
+                   alt="Острый соус Extra Hot"
+                   onerror="this.style.display='none'">
+              <span class="product-card__badge badge--fire">ЭКСТРА ХОТ</span>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name">EXTRA HOT</h3>
+              <p class="product-card__desc">Carolina Reaper в каждой капле. Не для слабаков. Если думаешь — уже поздно.</p>
+              <div class="heat-meter">
+                <span class="heat-meter__label">Острота</span>
+                <div class="heat-meter__dots">
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <div class="qty-ctrl card-qty"><button class="qty-btn" data-dir="-1">−</button><span class="qty-val">1</span><button class="qty-btn" data-dir="1">+</button></div>
+                <button class="btn btn--danger add-to-cart" data-id="extra-hot">В КОРЗИНУ</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== WHY ======================== -->
+    <section class="why" aria-labelledby="why-title">
+      <div class="container">
+        <h2 class="section-title" id="why-title">ПОЧЕМУ <span>HERR PEPPER</span></h2>
+        <div class="why__grid">
+          <div class="why__item">
+            <div class="why__icon">🌶️</div>
+            <h3 class="why__title">НАТУРАЛЬНЫЙ СОСТАВ</h3>
+            <p class="why__text">Только свежие перцы, натуральные специи и никакой химии. Каждый ингредиент — осознанный выбор.</p>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">🔥</div>
+            <h3 class="why__title">РУЧНОЕ ПРОИЗВОДСТВО</h3>
+            <p class="why__text">Каждая партия сделана вручную. Никаких конвейеров — только страсть к острому и уважение к продукту.</p>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">⚡</div>
+            <h3 class="why__title">УНИКАЛЬНЫЙ ВКУС</h3>
+            <p class="why__text">Не просто острый — интересный. Каждый соус — это история: тропики, пустыня, чистый огонь.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT TEASER ======================== -->
+    <section class="about-teaser" aria-labelledby="about-teaser-title">
+      <div class="container">
+        <h2 class="section-title" id="about-teaser-title">О <span>HERR PEPPER</span></h2>
+        <p>Всё началось с одержимости. С вопроса «а что если сделать острый соус, который действительно интересно есть?» Без компромиссов, без скуки — с характером и уважением к тем, кто его пробует.</p>
+        <a href="about.html" class="btn btn--primary">НАША ИСТОРИЯ</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="shop.html">Магазин</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2025 Herr Pepper. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Корзина" aria-modal="true">
+    <div class="cart-drawer__head">
+      <p class="cart-drawer__title">КОРЗИНА</p>
+      <button class="cart-close" id="cartClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody"></div>
+    <div class="cart-drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>

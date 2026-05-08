@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин — Herr Pepper</title>
+  <meta name="description" content="Купить острые соусы Herr Pepper. Titty Haity, Mango Jungo, Extra Hot — прямая доставка без наценок маркетплейса.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper — на главную">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html"   class="nav__link">Главная</a>
+        <a href="shop.html"    class="nav__link active">Магазин</a>
+        <a href="about.html"   class="nav__link">О нас</a>
+        <a href="contact.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <p class="page-hero__eyebrow">Прямая продажа без наценок</p>
+          <h1 class="page-hero__title">МАГАЗИН</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section">
+      <div class="container">
+        <div class="products__grid">
+
+          <!-- TITTY HAITY -->
+          <article class="product-card product-card--titty">
+            <div class="product-card__img-wrap">
+              <img src="assets/images/titty-haity.jpg"
+                   alt="Острый соус Titty Haity"
+                   onerror="this.style.display='none'">
+              <span class="product-card__badge">МЯГКИЙ</span>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name">TITTY HAITY</h2>
+              <p class="product-card__desc">Тропический острый соус с нотками манго и лайма. Идеален для морепродуктов, курицы и барбекю. Объём: 150 мл.</p>
+              <div class="heat-meter">
+                <span class="heat-meter__label">Острота</span>
+                <div class="heat-meter__dots">
+                  <span class="dot on titty"></span>
+                  <span class="dot on titty"></span>
+                  <span class="dot on titty"></span>
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                </div>
+              </div>
+              <p class="product-card__price">350 <sup>₽</sup></p>
+              <div class="card-actions">
+                <div class="qty-ctrl card-qty"><button class="qty-btn" data-dir="-1">−</button><span class="qty-val">1</span><button class="qty-btn" data-dir="1">+</button></div>
+                <button class="btn btn--primary add-to-cart" data-id="titty-haity">В КОРЗИНУ</button>
+              </div>
+              <p class="product-card__note">Доставка по России. Оплата при получении.</p>
+            </div>
+          </article>
+
+          <!-- MANGO JUNGO -->
+          <article class="product-card product-card--mango">
+            <div class="product-card__img-wrap">
+              <img src="assets/images/mango-jungo.jpg"
+                   alt="Острый соус Mango Jungo"
+                   onerror="this.style.display='none'">
+              <span class="product-card__badge">ОСТРЫЙ</span>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name">MANGO JUNGO</h2>
+              <p class="product-card__desc">Дикий манговый соус с характером. Сладость и жар в одном флаконе — для тех, кто умеет ценить вкус. Объём: 150 мл.</p>
+              <div class="heat-meter">
+                <span class="heat-meter__label">Острота</span>
+                <div class="heat-meter__dots">
+                  <span class="dot on mango"></span>
+                  <span class="dot on mango"></span>
+                  <span class="dot on mango"></span>
+                  <span class="dot on mango"></span>
+                  <span class="dot"></span>
+                </div>
+              </div>
+              <p class="product-card__price">350 <sup>₽</sup></p>
+              <div class="card-actions">
+                <div class="qty-ctrl card-qty"><button class="qty-btn" data-dir="-1">−</button><span class="qty-val">1</span><button class="qty-btn" data-dir="1">+</button></div>
+                <button class="btn btn--primary add-to-cart" data-id="mango-jungo">В КОРЗИНУ</button>
+              </div>
+              <p class="product-card__note">Доставка по России. Оплата при получении.</p>
+            </div>
+          </article>
+
+          <!-- EXTRA HOT -->
+          <article class="product-card product-card--hot">
+            <div class="product-card__img-wrap">
+              <img src="assets/images/extra-hot.jpg"
+                   alt="Острый соус Extra Hot"
+                   onerror="this.style.display='none'">
+              <span class="product-card__badge badge--fire">ЭКСТРА ХОТ</span>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name">EXTRA HOT</h2>
+              <p class="product-card__desc">Carolina Reaper в каждой капле. Не для слабаков. Если сомневаешься — уже поздно. Объём: 150 мл.</p>
+              <div class="heat-meter">
+                <span class="heat-meter__label">Острота</span>
+                <div class="heat-meter__dots">
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                  <span class="dot on fire"></span>
+                </div>
+              </div>
+              <p class="product-card__price">400 <sup>₽</sup></p>
+              <div class="card-actions">
+                <div class="qty-ctrl card-qty"><button class="qty-btn" data-dir="-1">−</button><span class="qty-val">1</span><button class="qty-btn" data-dir="1">+</button></div>
+                <button class="btn btn--danger add-to-cart" data-id="extra-hot">В КОРЗИНУ</button>
+              </div>
+              <p class="product-card__note">Доставка по России. Оплата при получении.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Herr Pepper">
+        <span class="logo__herr">HERR</span>
+        <span class="logo__pepper">PEPPER</span>
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="shop.html">Магазин</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2025 Herr Pepper. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Корзина" aria-modal="true">
+    <div class="cart-drawer__head">
+      <p class="cart-drawer__title">КОРЗИНА</p>
+      <button class="cart-close" id="cartClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody"></div>
+    <div class="cart-drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>
